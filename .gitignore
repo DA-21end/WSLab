@@ -15,3 +15,6 @@ staticfiles/
 
 # VS Code
 .vscode/
+
+# Database
+db.sqlite3
